@@ -1,0 +1,166 @@
+                                                                                                                                          <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Beneficios del reciclaje</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background:
+                linear-gradient(rgba(255,255,255,0.92), rgba(255,255,255,0.92)),
+                url('snoo.png') no-repeat center center/cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px;
+            color: #2e4d3b;
+        }
+
+        .contenedor {
+            background: rgba(255,255,255,0.97);
+            max-width: 950px;
+            padding: 50px;
+            border-radius: 35px;
+            box-shadow: 0 25px 50px rgba(0,0,0,0.18);
+            animation: aparecer 1.1s ease;
+            border: 2px solid #c8e6c9;
+        }
+
+        h1 {
+            font-size: 2.9em;
+            margin-bottom: 30px;
+            color: #2e7d32;
+            text-align: center;
+            animation: titulo 1.2s ease;
+        }
+
+        h2 {
+            margin-top: 35px;
+            margin-bottom: 15px;
+            color: #388e3c;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        ul {
+            margin-left: 30px;
+        }
+
+        li {
+            margin-bottom: 15px;
+            font-size: 1.15em;
+            line-height: 1.7;
+            color: #4e6f5b;
+            transition: transform 0.3s, color 0.3s;
+        }
+
+        li:hover {
+            transform: translateX(6px);
+            color: #2e7d32;
+        }
+
+        /* ===== BOTÓN ESTILO PREMIUM ===== */
+        .btn-menu {
+            margin-top: 40px;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 15px 40px;
+            border-radius: 35px;
+            text-decoration: none;
+            font-size: 1.1em;
+            font-weight: bold;
+            color: #0b2e13;
+            background: linear-gradient(135deg, #66bb6a, #43a047);
+            box-shadow: 0 10px 25px rgba(67,160,71,0.45);
+            transition: all 0.35s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-menu::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: rgba(255,255,255,0.35);
+            transform: skewX(-25deg);
+            transition: 0.5s;
+        }
+
+        .btn-menu:hover::after {
+            left: 120%;
+        }
+
+        .btn-menu:hover {
+            transform: translateY(-4px) scale(1.04);
+            box-shadow: 0 18px 35px rgba(76,175,80,0.6);
+        }
+
+        @keyframes aparecer {
+            from {
+                opacity: 0;
+                transform: translateY(25px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes titulo {
+            from {
+                opacity: 0;
+                transform: translateY(-25px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="contenedor">
+        <h1>🌱 Beneficios del reciclaje</h1>
+
+        <h2>🌍 Ambientales</h2>
+        <ul>
+            <li>Disminución de residuos sólidos.</li>
+            <li>Incremento de la calidad del suelo.</li>
+            <li>Reducción de la emisión de gases de efecto invernadero.</li>
+            <li>Mejora de la calidad del aire.</li>
+            <li>Contribución a la estabilización del clima.</li>
+        </ul>
+
+        <h2>💰 Económicos</h2>
+        <ul>
+            <li>Venta de residuos a empresas recicladoras.</li>
+            <li>Ahorro en el hogar usando materiales reciclados.</li>
+            <li>Creación de artículos con materiales reutilizados.</li>
+            <li>Oportunidad de emprendimiento ecológico.</li>
+        </ul>
+
+        <h2>👥 Sociales</h2>
+        <ul>
+            <li>Fomenta una cultura de responsabilidad ambiental.</li>
+        </ul>
+
+        <a href="menu.html" class="btn-menu">
+            ← Volver al menú
+        </a>
+    </div>
+
+</body>
+</html>
